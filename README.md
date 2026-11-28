@@ -1,11 +1,12 @@
-# Ahmed Sameh Sobhy
-
-### Senior Network Security Engineer | Cairo, Egypt
+<p align="center">
+  <img src="banner-dark.svg#gh-dark-mode-only" alt="Ahmed Sameh Sobhy, Senior Network Security Engineer" width="100%">
+  <img src="banner-light.svg#gh-light-mode-only" alt="Ahmed Sameh Sobhy, Senior Network Security Engineer" width="100%">
+</p>
 
 Network security engineer with a background in security infrastructure, cybersecurity solutions and enterprise security operations. I implement, manage and troubleshoot security technologies, and I design secure, reliable and scalable security solutions.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmed--sameh--sobhy-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-sameh-sobhy)
-[![Email](https://img.shields.io/badge/Email-AhmedSameh1600%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:AhmedSameh1600@gmail.com)
+[![Email](https://img.shields.io/badge/Email-AhmedSameh1600%40gmail.com-6e7681?logo=gmail&logoColor=white)](mailto:AhmedSameh1600@gmail.com)
 
 ## Experience
 
