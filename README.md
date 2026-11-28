@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="banner-dark.svg#gh-dark-mode-only" alt="Ahmed Sameh Sobhy, Senior Network Security Engineer" width="100%">
+  <img src="banner-light.svg#gh-light-mode-only" alt="Ahmed Sameh Sobhy, Senior Network Security Engineer" width="100%">
+</p>
+
 </p>
 
 Network security engineer with a background in security infrastructure, cybersecurity solutions and enterprise security operations. I implement, manage and troubleshoot security technologies, and I design secure, reliable and scalable security solutions.
