@@ -28,35 +28,27 @@
 
 **Firewalls**
 
-![Palo Alto Networks](https://img.shields.io/badge/Palo%20Alto%20Networks-FA582D?style=for-the-badge&logo=paloaltonetworks&logoColor=white)
-![FortiGate](https://img.shields.io/badge/FortiGate-DA291C?style=for-the-badge&logo=fortinet&logoColor=white)
+Palo Alto Networks, FortiGate
 
 **Network access & identity**
 
-![Cisco ISE](https://img.shields.io/badge/Cisco%20ISE-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+Cisco ISE
 
 **Endpoint & data protection**
 
-![Kaspersky](https://img.shields.io/badge/Kaspersky-006D5C?style=for-the-badge&logo=kaspersky&logoColor=white)
-![Forcepoint DLP](https://img.shields.io/badge/Forcepoint%20DLP-C8102E?style=for-the-badge&logo=forcepoint&logoColor=white)
+Kaspersky, Forcepoint DLP
 
 **SIEM & monitoring**
 
-![FortiSIEM](https://img.shields.io/badge/FortiSIEM-DA291C?style=for-the-badge&logo=fortinet&logoColor=white)
-![IBM QRadar](https://img.shields.io/badge/IBM%20QRadar-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
+FortiSIEM, IBM QRadar
 
 **Vulnerability assessment & load balancing**
 
-![Nessus](https://img.shields.io/badge/Nessus-00A9E0?style=for-the-badge&logo=tenable&logoColor=white)
-![Nexpose](https://img.shields.io/badge/Nexpose-2C3E50?style=for-the-badge&logo=rapid7&logoColor=white)
-![F5](https://img.shields.io/badge/F5-E4002B?style=for-the-badge&logo=f5&logoColor=white)
+Nessus, Nexpose, F5
 
 <sub>F5 (LTM/GTM, Advanced WAF), FortiSIEM and IBM QRadar are at basic working-knowledge level.</sub>
 
 ## Certifications
-
-![CCNA](https://img.shields.io/badge/CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![CCNP Security](https://img.shields.io/badge/CCNP%20Security-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 
 - **CCNP Security**, valid to November 2028.
 - **CCNA**.
