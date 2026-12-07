@@ -8,7 +8,7 @@
 </h1>
 
 <p align="center">
-  <img src="assets/typing.svg" width="640" height="48" alt="Senior Network Security Engineer, IT Instructor and Researcher" />
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?lines=Senior%20Network%20Security%20Engineer;IT%20Instructor%20%26%20Researcher&font=Fira%20Code&weight=600&size=22&color=D4AF37&background=0B1B2B&center=true&vCenter=true&width=640&height=48&duration=3500&pause=900" alt="Senior Network Security Engineer, IT Instructor and Researcher" /></a>
 </p>
 
 <p align="center">
