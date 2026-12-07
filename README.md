@@ -1,11 +1,14 @@
 <h1 align="center">
-  <img src="https://golden-falcon-store.pages.dev/icons/com.goldenfalcon.store.png?v=logo20261206" width="96" alt="Golden Falcon" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/as-mark-white.svg" />
+    <img src="assets/as-mark-black.svg" width="96" alt="AS monogram" />
+  </picture>
   <br />
   Welcome to Ahmed Sameh Sobhy's profile! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" alt="waving hand" />
 </h1>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?lines=Senior%20Network%20Security%20Engineer;Network%20Security%20%26%20Systems%20Engineer;IT%20Instructor&font=Fira%20Code&weight=600&size=22&color=D4AF37&background=0B1B2B&center=true&vCenter=true&width=640&height=48&duration=3500&pause=900" alt="Senior Network Security Engineer, Network Security and Systems Engineer, IT Instructor" /></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?lines=Senior%20Network%20Security%20Engineer;IT%20Instructor%20%26%20Researcher&font=Fira%20Code&weight=600&size=22&color=D4AF37&background=0B1B2B&center=true&vCenter=true&width=640&height=48&duration=3500&pause=900" alt="Senior Network Security Engineer, IT Instructor and Researcher" /></a>
 </p>
 
 <p align="center">
