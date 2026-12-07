@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <b>Network security engineer in Cairo, Egypt</b><br />
+  <b>Senior Network security engineer in Cairo, Egypt</b><br />
   Firewalls, network access control, endpoint protection and SIEM in enterprise networks.
 </p>
 
