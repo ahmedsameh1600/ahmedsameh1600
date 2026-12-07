@@ -1,80 +1,94 @@
+<h1 align="center">
+  <img src="https://golden-falcon-store.pages.dev/icons/com.goldenfalcon.store.png?v=logo20261206" width="96" alt="Golden Falcon" />
+  <br />
+  Welcome to Ahmed Sameh Sobhy's profile! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" alt="waving hand" />
+</h1>
+
 <p align="center">
-  <img src="banner-dark.svg#gh-dark-mode-only" alt="Ahmed Sameh Sobhy, Senior Network Security Engineer" width="100%">
-  <img src="banner-light.svg#gh-light-mode-only" alt="Ahmed Sameh Sobhy, Senior Network Security Engineer" width="100%">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?lines=Senior%20Network%20Security%20Engineer;Network%20Security%20%26%20Systems%20Engineer;IT%20Instructor&font=Fira%20Code&weight=600&size=22&color=D4AF37&background=0B1B2B&center=true&vCenter=true&width=640&height=48&duration=3500&pause=900" alt="Senior Network Security Engineer, Network Security and Systems Engineer, IT Instructor" /></a>
 </p>
 
-Network security engineer with a background in security infrastructure, cybersecurity solutions and enterprise security operations. I implement, manage and troubleshoot security technologies, and I design secure, reliable and scalable security solutions.
+<p align="center">
+  <b>Network security engineer in Cairo, Egypt</b><br />
+  Firewalls, network access control, endpoint protection and SIEM in enterprise networks.
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmed--sameh--sobhy-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-sameh-sobhy)
-[![Email](https://img.shields.io/badge/Email-AhmedSameh1600%40gmail.com-6e7681?logo=gmail&logoColor=white)](mailto:AhmedSameh1600@gmail.com)
+## About me
 
-## Experience
+- **Senior Network Security Engineer** at Telecom Egypt, since February 2025.
+- **Network Security & Systems Engineer** at IDSC (Egyptian Cabinet), May 2020 to February 2025.
+- **IT instructor** since 2019, teaching CCNA R&S, CCNA/CCNP Security, MCSA, MCSE, FortiGate and Palo Alto.
+- BSc in Computer Science & Information Systems, Suez Canal University (2015 to 2019).
+- Based in Cairo, Egypt.
 
-**Senior Network Security Engineer, Telecom Egypt** (Feb 2025 - Present)
-- Install, configure and maintain security hardware and software, and troubleshoot security issues.
-- Hands-on with Palo Alto and FortiGate firewalls, Kaspersky EPP and Cisco ISE (NAC).
-- Lead design and architecture of in-house security solutions, and write HLD/CM documents.
-- Lead deployment of security projects end to end: planning, execution, testing and handover.
-- Own the vendor selection cycle: RFPs, POCs, technical workshops and comparative analysis.
-- Guide and support junior engineers and support teams.
+## Tech stack
 
-**Network Security & Systems Engineer, IDSC - The Egyptian Cabinet** (May 2020 - Feb 2025)
-- Designed and optimized secure network architectures.
-- Led incident response and forensic analysis.
-- Managed firewalls and zero-day threats, and monitored traffic with a SIEM.
-- Built and enforced security policies, DR and business continuity plans.
-- Automated security processes with scripts and tools, and reported to stakeholders.
+**Firewalls**
 
-**Part-time IT Instructor** (2019 - Present)
-- CCNA R&S, MCSA, MCSE, CCNA/CCNP Security.
+![Palo Alto Networks](https://img.shields.io/badge/Palo%20Alto%20Networks-FA582D?style=for-the-badge&logo=paloaltonetworks&logoColor=white)
+![FortiGate](https://img.shields.io/badge/FortiGate-DA291C?style=for-the-badge&logo=fortinet&logoColor=white)
 
-## Technical Skills
+**Network access & identity**
 
-| Area | Tools and topics |
-|---|---|
-| Network and security architecture | HLD/LLD/CM, segmentation, zero-trust concepts, high availability, DR |
-| Firewalls and VPN | Palo Alto, FortiGate, Forcepoint, Ivanti VPN |
-| SIEM and threat detection | FortiSIEM, IBM QRadar, Nessus, Nexpose, IOC analysis, incident response |
-| Endpoint, NAC and email | Kaspersky EPP, Cisco ISE (802.1X, profiling, posture, guest), FortiMail |
-| DNS, WAF and load balancing | Infoblox, F5 Advanced WAF (ASM), F5 LTM, F5 GTM |
-| Cloud and virtualization | VMware vSphere basics, Azure and AWS fundamentals |
-| Automation | Bash, Python basics |
-| Networking | Routing and switching, VLANs, STP, OSPF |
-| Governance | Security policies, standards, hardening, RFPs, vendor evaluation, POCs |
+![Cisco ISE](https://img.shields.io/badge/Cisco%20ISE-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 
-## Selected Projects
+**Endpoint & data protection**
 
-- Implemented and managed Palo Alto Prisma Cloud in test and production for workload protection.
-- Implemented and managed the Firemon Security Management Platform for firewall policy automation and compliance monitoring.
-- Migrated DNS and mail services from the IDSC Data Center to the Armed Forces Data Center with minimal downtime.
-- Planned and ran Fortinet upgrades for FortiGate firewalls and FortiMail.
-- Ran Proofpoint and Trellix email security POCs in a controlled environment.
+![Kaspersky](https://img.shields.io/badge/Kaspersky-006D5C?style=for-the-badge&logo=kaspersky&logoColor=white)
+![Forcepoint DLP](https://img.shields.io/badge/Forcepoint%20DLP-C8102E?style=for-the-badge&logo=forcepoint&logoColor=white)
+
+**SIEM & monitoring**
+
+![FortiSIEM](https://img.shields.io/badge/FortiSIEM-DA291C?style=for-the-badge&logo=fortinet&logoColor=white)
+![IBM QRadar](https://img.shields.io/badge/IBM%20QRadar-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
+
+**Vulnerability assessment & load balancing**
+
+![Nessus](https://img.shields.io/badge/Nessus-00A9E0?style=for-the-badge&logo=tenable&logoColor=white)
+![Nexpose](https://img.shields.io/badge/Nexpose-2C3E50?style=for-the-badge&logo=rapid7&logoColor=white)
+![F5](https://img.shields.io/badge/F5-E4002B?style=for-the-badge&logo=f5&logoColor=white)
+
+<sub>F5 (LTM/GTM, Advanced WAF), FortiSIEM and IBM QRadar are at basic working-knowledge level.</sub>
 
 ## Certifications
 
-- Proofpoint Certified AI Agent Security Specialist 2026 (Apr 2026)
-- Kaspersky Next EDR Foundations, Certified Professional 12.7 and 12.5 (Nov 2025)
-- Oracle Cloud Infrastructure 2025 Foundations Associate, 1Z0-1085-25 (Nov 2025)
-- Certified AppSec Practitioner, CAP (Aug 2025)
-- CCNP Security CORE (Dec 2022), renewed until Nov 2028
-- GitHub Foundations (Sep 2024)
-- NSE 4 Network Security Professional and NSE 3 Network Security Associate (Sep 2023)
-- Introduction to Linux LFS101, The Linux Foundation (Nov 2025)
-- Introduction to FinOps, FinOps Foundation (Nov 2025)
-- AWS Cloud Practitioner CLF-C01 (May 2023)
-- Microsoft Azure Fundamentals AZ-900 (May 2022)
-- CCNA R&S (Mar 2019) and CCNA Cyber Ops Academy
+![CCNA](https://img.shields.io/badge/CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![CCNP Security](https://img.shields.io/badge/CCNP%20Security-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 
-## Education and Training
+- **CCNP Security**, valid to November 2028.
+- **CCNA**.
 
-- **DEPI Scholarship, DevOps Track** (Nov 2024 - May 2025): graduation project, Java DevOps CI/CD (Docker, Jenkins, Ansible, Maven)
-- **NTI Scholarship, VMware vSphere** (Feb 2024 - Apr 2024)
-- **NTI Scholarship, Cyber Security Track** (Dec 2019 - Mar 2020): graduation project, Digital Forensics
-- **Suez Canal University** (2015 - 2019): B.Sc. Computer Science and Information Systems, Very Good (graduation project: Excellent)
-- NTRA EGCERT Cybersecurity Workshop (Aug 2021): incident response, digital forensics, malware analysis
-- Kaspersky Official 12.5 Next EDR Foundations Training, Egypt (Oct 2025)
-- Security Copilot Workshop, Microsoft Egypt (Sep 2026)
+## Education & training
 
-## Languages
+- **BSc Computer Science & Information Systems**, Suez Canal University, 2015 to 2019.
+- **NTI Cyber Security**, 2019 to 2020.
+- **DEPI DevOps track**, 2024 to 2025.
+- **VMware**, 2024.
 
-Arabic (native), English (very good)
+## Links
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ahmed-sameh-sobhy"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://ahmedsamehsobhyali.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0B1B2B?style=for-the-badge&logo=vercel&logoColor=D4AF37" alt="Portfolio" /></a>
+  <a href="https://ahmed-sameh-v3.pages.dev"><img src="https://img.shields.io/badge/Portfolio%20v3-0B1B2B?style=for-the-badge&logo=cloudflare&logoColor=D4AF37" alt="Portfolio v3" /></a>
+  <a href="mailto:AhmedSameh1600@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+## GitHub
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmedsameh1600&theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmedsameh1600&theme=github" alt="GitHub profile summary" />
+  </picture>
+</p>
+
+<p align="center">
+  <sub>Most of my repositories are private (product and client work), so the public activity here is only part of the picture.</sub>
+</p>
+
+<p align="center">
+  <img src="https://golden-falcon-store.pages.dev/icons/com.goldenfalcon.store.png?v=logo20261206" width="26" alt="Golden Falcon" />
+  <br />
+  <sub><b>Golden Falcon CO</b>, apps and tools built by Ahmed</sub>
+</p>
