@@ -82,7 +82,7 @@ Nessus, Nexpose, F5
 </p>
 
 <p align="center">
-  <img src="https://golden-falcon-store.pages.dev/icons/com.goldenfalcon.store.png?v=logo20261207" width="56" alt="Golden Falcon" />
+  <img src="https://golden-falcon-store.pages.dev/icons/com.goldenfalcon.store.png?v=logo20261207b" width="56" alt="Golden Falcon" />
   <br />
   <sub><b>Golden Falcon CO</b>, apps and tools built by Ahmed Sobhy</sub>
   <br />
